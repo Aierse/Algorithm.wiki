@@ -1,1 +1,1 @@
-Welcome to the Algorithm wiki!
+프로그래머스 알고리즘 문제 및 풀이를 정리한 위키입니다.
