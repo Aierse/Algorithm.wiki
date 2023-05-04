@@ -2,5 +2,6 @@
 * [120843: 공 던지기](https://github.com/Aierse/Algorithm/wiki/120843:-%EA%B3%B5%EB%8D%98%EC%A7%80%EA%B8%B0)
 * [181840: 정수찾기](https://github.com/Aierse/Algorithm/wiki/181840:-%EC%A0%95%EC%88%98-%EC%B0%BE%EA%B8%B0)
 * [181841: 꼬리 문자열](https://github.com/Aierse/Algorithm/wiki/181841:-%EA%BC%AC%EB%A6%AC-%EB%AC%B8%EC%9E%90%EC%97%B4)
+* [181936: 공배수](https://github.com/Aierse/Algorithm/wiki/181936:-%EA%B3%B5%EB%B0%B0%EC%88%98)
 # LEVEL 1
 # LEVEL 2
