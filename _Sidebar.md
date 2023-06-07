@@ -7,5 +7,6 @@
 * [181894: 2의 영역](https://github.com/Aierse/Algorithm/wiki/181894:-2%EC%9D%98-%EC%98%81%EC%97%AD)
 * [181910: 문자열의 뒤의 n글자](https://github.com/Aierse/Algorithm/wiki/181910:-%EB%AC%B8%EC%9E%90%EC%97%B4%EC%9D%98-%EB%92%A4%EC%9D%98-n%EA%B8%80%EC%9E%90)
 * [181936: 공배수](https://github.com/Aierse/Algorithm/wiki/181936:-%EA%B3%B5%EB%B0%B0%EC%88%98)
+* [181938: 두 수의 연산값 비교하기](https://github.com/Aierse/Algorithm/wiki/181938:-%EB%91%90-%EC%88%98%EC%9D%98-%EC%97%B0%EC%82%B0%EA%B0%92-%EB%B9%84%EA%B5%90%ED%95%98%EA%B8%B0)
 # LEVEL 1
 # LEVEL 2
