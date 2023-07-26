@@ -1,6 +1,6 @@
 # LEVEL 0
 * [120843: 공 던지기](https://github.com/Aierse/Algorithm/wiki/120843:-%EA%B3%B5%EB%8D%98%EC%A7%80%EA%B8%B0)
-* [181838: 날짜 비교하기](https://github.com/Aierse/Algorithm/wiki/181383:-%EB%82%A0%EC%A7%9C-%EB%B9%84%EA%B5%90%ED%95%98%EA%B8%B0)
+* [181838: 날짜 비교하기](https://github.com/Aierse/Algorithm/wiki/181838:-%EB%82%A0%EC%A7%9C-%EB%B9%84%EA%B5%90%ED%95%98%EA%B8%B0)
 * [181840: 정수찾기](https://github.com/Aierse/Algorithm/wiki/181840:-%EC%A0%95%EC%88%98-%EC%B0%BE%EA%B8%B0)
 * [181841: 꼬리 문자열](https://github.com/Aierse/Algorithm/wiki/181841:-%EA%BC%AC%EB%A6%AC-%EB%AC%B8%EC%9E%90%EC%97%B4)
 * [181842: 부분 문자열](https://github.com/Aierse/Algorithm/wiki/181842:-%EB%B6%80%EB%B6%84-%EB%AC%B8%EC%9E%90%EC%97%B4)
